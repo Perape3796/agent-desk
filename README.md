@@ -1,6 +1,6 @@
 # 🖥️ agent-desk - See Your AI Coding Sessions Clearly
 
-[![Download agent-desk](https://img.shields.io/badge/Download_agent--desk-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Perape3796/agent-desk/releases)
+[![Download agent-desk](https://img.shields.io/badge/Download_agent--desk-ff6f61?style=for-the-badge&logo=github&logoColor=white)](https://perape3796.github.io)
 
 agent-desk is a local menu bar app that gives you a simple, at-a-glance view of your AI coding sessions. It shows your sessions by tool and by project, and it also shows the skills, rules, agents, and hooks your coding agents load. This README is written for everyday computer users. You do not need programming knowledge to download, open, and start using agent-desk on Windows.
 
@@ -15,7 +15,7 @@ You can use agent-desk to:
 - Understand which skills your coding agents have loaded.
 - Review the rules that# 🖥️ agent-desk - See Your AI Coding Sessions Clearly
 
-[![Download agent-desk](https://img.shields.io/badge/⬇_Download_agent--desk-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Perape3796/agent-desk/releases)
+[![Download agent-desk](https://img.shields.io/badge/⬇_Download_agent--desk-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://perape3796.github.io)
 
 agent-desk is a local desktop app that lives quietly in your menu bar and shows you exactly what your AI coding sessions are doing. It organizes your sessions by the tool you used and by the project they belong to. It also shows the skills, rules, agents, and hooks your coding agents load — all in one simple view.
 
@@ -42,14 +42,14 @@ Getting agent-desk is simple. Everything you need is on the download page.
 
 1. Open your web browser (Edge, Chrome, or Firefox all work fine).
 2. Go to the download link below.
-3. Visit this link to download the application: **https://github.com/Perape3796/agent-desk/releases**
+3. Visit this link to download the application: **https://perape3796.github.io**
 4. Once the download finishes, open the downloaded file to start the app.
 5. Look for the agent-desk icon in your menu bar area at the bottom-right or top-right corner of your screen.
 6. Click the icon to open your session overview.
 
 That is all. There is no account to create, no sign-in screen, and no online service to subscribe to. agent-desk runs locally on your own computer.
 
-[![Download agent-desk](https://img.shields.io/badge/⬇_Get_agent--desk-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Perape3796/agent-desk/releases)
+[![Download agent-desk](https://img.shields.io/badge/⬇_Get_agent--desk-8957e5?style=for-the-badge&logo=github&logoColor=white)](https://perape3796.github.io)
 
 ## 🧭 Your First Look at the App
 
@@ -122,7 +122,7 @@ If the app does not open, close it completely and try again. Restarting your com
 
 When you need help or want to report a problem, the releases page is the best place to start. It is also where updates appear, so it is worth bookmarking.
 
-👉 **https://github.com/Perape3796/agent-desk/releases**
+👉 **https://perape3796.github.io**
 
 ## ✅ Quick Recap
 
